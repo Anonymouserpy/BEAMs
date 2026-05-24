@@ -1,3 +1,25 @@
 Database connection failed: could not find driver
 Internal TCP socket listening on 127.0.0.1:8081
 WebSocket server started on port 8080
+New WebSocket connection (51)
+Connection 51 closed
+New WebSocket connection (83)
+Connection 83 closed
+New WebSocket connection (86)
+Connection 86 closed
+New WebSocket connection (89)
+Connection 89 closed
+New WebSocket connection (92)
+Connection 92 closed
+New WebSocket connection (95)
+Connection 95 closed
+New WebSocket connection (98)
+Connection 98 closed
+New WebSocket connection (101)
+Connection 101 closed
+New WebSocket connection (104)
+Connection 104 closed
+New WebSocket connection (107)
+Connection 107 closed
+New WebSocket connection (110)
+Connection 110 closed
