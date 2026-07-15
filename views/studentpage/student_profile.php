@@ -656,7 +656,7 @@ function broadcastWebSocket($data) {
                         </div>
                         <div class="quick-actions">
                             <a href="student_dashboard.php" class="action-btn"><i class="fas fa-chart-pie"></i>Dashboard</a>
-                            <a href="student_events.php" class="action-btn"><i class="fas fa-calendar-alt"></i>Events</a>
+                            <a href="student_event.php" class="action-btn"><i class="fas fa-calendar-alt"></i>Events</a>
                             <a href="student_attendance.php" class="action-btn"><i class="fas fa-clock"></i>Attendance</a>
                             <a href="student_fines.php" class="action-btn"><i class="fas fa-coins"></i>Fines</a>
                         </div>
